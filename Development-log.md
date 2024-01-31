@@ -691,6 +691,7 @@ Ny versjon av BDMI medlemsregister.
 31.01.2024 * 56
 * Litt usikker rundt hele merge-prosessen.
         Konkludert foreløpig med at jeg fortsetter med staging branch slik jeg har gjort.
+* Flyttet logg fra repo til wiki på github. Skal kunne klones lokalt.
 
 
 I forbindelse med punktet under her, så tenker jeg det i tillegg bør legges inn en sjekk når man trykker på aktiver abb. 
