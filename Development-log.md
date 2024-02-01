@@ -696,6 +696,11 @@
 * La til sjekk i activatesubscription funksjon i MemberFormUser som sjekker om Vipps agreement allerede er aktivert. I såfall gis bruker beskjed om dette og side lastes på nytt. I tillegg lagt til en ekstra sjekk i forbondelse med idempotencykey slik at det IKKE settes ny key hvis status på agreement er PENDING. I teorien skal man da kunne "fortsette" der man slapp.
 * Fjernet igjen knappen for å kunne fortsette, da dette ikke funker.
 * Commit.
+* La til tekst på MemberFormUser som sier Sjekker Vipps status... som står til vippsAgreementStatus har fått en verdi. Dette for å sikre at man ikke trykker på aktiver en gang til hvis tregt nett.
+* Satte vippsAgreementStatus til undefined hvis ikke agreementid eksisterer. Dette for at det ikke skal stå Sjekker Vipps status... i evigheten hvis ikke aktivert enda... Også i MemberFormUser
+* Sjekker om vippsagreementstatus er ACTIVE før man evt kaller opp deActivateSubscribtion i MemberFormUser under deleteMember.
+* Flere commits underveis.
+* Merger til Main nå og tar en liten test før det får være godt nok til lansering på Villreinkvelden i morra.
 
 ## TODO:
 
