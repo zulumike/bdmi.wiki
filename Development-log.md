@@ -685,11 +685,17 @@
 * Økt max-width i homepagetopdiv til 1024.
 * Lagt til css for tabell i MemberList slik at tekst ikke wrappes (hopper til ny linje)
 
-### 31.01.2024 * 56
+### 31.01.2024 -56
 * Litt usikker rundt hele merge-prosessen.
         Konkludert foreløpig med at jeg fortsetter med staging branch slik jeg har gjort.
 * Flyttet logg fra repo til wiki på github. Skal kunne klones lokalt.
 
+### 01.02.2024 -57
+* Fjernet knappen for "start aktivering på nytt" hvis vipps agreement status er PENDING.
+* Commit
+* La til sjekk i activatesubscription funksjon i MemberFormUser som sjekker om Vipps agreement allerede er aktivert. I såfall gis bruker beskjed om dette og side lastes på nytt. I tillegg lagt til en ekstra sjekk i forbondelse med idempotencykey slik at det IKKE settes ny key hvis status på agreement er PENDING. I teorien skal man da kunne "fortsette" der man slapp.
+* Fjernet igjen knappen for å kunne fortsette, da dette ikke funker.
+* Commit.
 
 ## TODO:
 
