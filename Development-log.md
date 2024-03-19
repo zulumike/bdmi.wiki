@@ -702,6 +702,16 @@
 * Flere commits underveis.
 * Merger til Main nå og tar en liten test før det får være godt nok til lansering på Villreinkvelden i morra.
 
+### 19.03.2024 -58
+* Lastet opp json av tidligere medlemmer.
+Fikk problem med feltene zipcode, phone og deleted pga at disse må stå med "" rundt.
+Fikset dette manuelt i db
+* Viser set også en bug i min kode.
+Hvis kunde ligger inne uten telefonnr, så vil funksjonen checkifmemberexist "finne"
+feil medlem, da den vil stoppe på første medlem uten registrert telefonnr ved f.eks submitlogin i homepage som kaller opp funksjonen uten å oppgi phone som søkeref.
+Fikset med å legge til phonenumber !== '' i if-setningen.
+* Kjørte commit på main
+
 ## TODO:
 
 NB: Ved belastning av årets kontingent: Er vel idag ikke noe funksjon som sjekker om kunde nylig har betalt på annen måte eller 
