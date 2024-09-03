@@ -712,6 +712,12 @@ feil medlem, da den vil stoppe på første medlem uten registrert telefonnr ved 
 Fikset med å legge til phonenumber !== '' i if-setningen.
 * Kjørte commit på main
 
+### 03.09.2024 -59
+* Flyttet kode fra frontend til backend. Api returnerer mindre data, samt oppkall av api inneholder mindre informasjon.
+Gjelder funksjonen checkIfMemberExist som kjører når man prøver å logge inn.
+random kode generator kjøres nå også i backend basert på en felles algoritme som også ligger i frontend. Slipper da å utveksle denne via api
+Mer må flyttes etterhvert...
+
 ## TODO:
 
 NB: Ved belastning av årets kontingent: Er vel idag ikke noe funksjon som sjekker om kunde nylig har betalt på annen måte eller 
