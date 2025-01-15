@@ -718,6 +718,11 @@ Gjelder funksjonen checkIfMemberExist som kjører når man prøver å logge inn.
 random kode generator kjøres nå også i backend basert på en felles algoritme som også ligger i frontend. Slipper da å utveksle denne via api
 Mer må flyttes etterhvert...
 
+### 15.01.2025 -60
+* Lagt til igjen vipps api. Men la til et oppkall en funksjon i api som sjekker om gitt medlem faktisk har gitt mobilnr.
+Hvis ikke skrives dette i context.log, ellers ingen feilmelding. Endret random kode funksjon slik at denne fungerer igjen (problem var at januar skrives som måned 0 av javascript og jeg brukte måned-tall for deler av koden. La inn igjen valg for vipps i memberform.
+
+
 ## TODO:
 
 NB: Ved belastning av årets kontingent: Er vel idag ikke noe funksjon som sjekker om kunde nylig har betalt på annen måte eller 
